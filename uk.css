@@ -1451,13 +1451,52 @@
 }
 :is(#wrapwrap, body) .uk .zoom-bar .zoom-btn { position: static; }
 :is(#wrapwrap, body) .uk .zoom-count { font-size: var(--step--1); min-width: 4.5ch; text-align: center; color: rgb(255 255 255 / .8); }
-:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card { text-align: center; border-top: 5px solid var(--orange); }
-:is(#wrapwrap, body) .uk .santa-pop .santa-gift { font-size: 3.4rem; line-height: 1; margin: 0 0 6px; display: inline-block; animation: santa-wiggle 2.4s ease-in-out infinite; }
-@keyframes santa-wiggle { 0%, 70%, 100% { rotate: 0deg; } 76% { rotate: -9deg; } 84% { rotate: 8deg; } 92% { rotate: -4deg; } }
-:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card h2 { margin-top: .2em; }
-:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card p { font-size: var(--step-0); }
+:is(#wrapwrap, body) .uk .santa-pop .signup-pop-scrim { background: rgb(60 6 12 / .62); }
+:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card {
+  text-align: center; width: min(100%, 420px);
+  background: #FFF8EE; border: 0; border-radius: 26px;
+  padding: 26px clamp(20px, 5vw, 34px) 30px;
+  box-shadow: 0 24px 60px rgb(40 0 6 / .45), inset 0 0 0 1px rgb(255 255 255 / .6);
+}
+:is(#wrapwrap, body) .uk .santa-x {
+  position: absolute; top: 14px; right: 14px; width: 38px; height: 38px;
+  display: grid; place-items: center; border: 0; border-radius: 50%;
+  background: none; color: #8A8F96; cursor: pointer;
+}
+:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card:focus { outline: none; }
+:is(#wrapwrap, body) .uk .santa-x:hover { background: rgb(0 0 0 / .05); color: var(--ink); }
+:is(#wrapwrap, body) .uk .santa-gift { display: block; margin: 0 auto 8px; overflow: visible; }
+:is(#wrapwrap, body) .uk .santa-box { transform-origin: 80px 102px; animation: santa-wiggle 2.6s ease-in-out infinite; }
+:is(#wrapwrap, body) .uk .santa-burst { animation: santa-burst 2.6s ease-in-out infinite; }
+@keyframes santa-wiggle { 0%, 66%, 100% { transform: rotate(0); } 72% { transform: rotate(-7deg); } 80% { transform: rotate(6deg); } 88% { transform: rotate(-3deg); } }
+@keyframes santa-burst { 0%, 60%, 100% { opacity: 1; } 70%, 90% { opacity: .35; } }
+:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card h2 {
+  font-size: clamp(1.7rem, 1.3rem + 1.6vw, 2.15rem); line-height: 1.12; letter-spacing: -.02em;
+  color: #1B1F24; margin: 0 0 .35em; text-wrap: balance;
+}
+:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card .santa-sub {
+  font-family: var(--display); font-weight: 700; font-size: clamp(1.05rem, .95rem + .5vw, 1.3rem);
+  color: #0E3A5B; margin: 0 0 22px;
+}
+:is(#wrapwrap, body) .uk .santa-won .signup-pop-card .santa-sub { font-family: var(--body); font-weight: 500; font-size: var(--step-0); color: var(--ink-soft); }
+:is(#wrapwrap, body) .uk .santa-btn {
+  display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%;
+  padding: 16px 22px; border-radius: 16px; text-decoration: none;
+  background: #C8102E; color: #fff; font-family: var(--body); font-weight: 600; font-size: 1.2rem;
+  box-shadow: 0 8px 20px rgb(200 16 46 / .35); transition: background .18s, transform .18s;
+}
+:is(#wrapwrap, body) .uk .santa-btn:hover { background: #A80C26; color: #fff; transform: translateY(-1px); }
+:is(#wrapwrap, body) .uk .santa-btn:focus-visible { outline: 3px solid #F2B544; outline-offset: 3px; }
+:is(#wrapwrap, body) .uk .santa-snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+:is(#wrapwrap, body) .uk .santa-snow i {
+  position: absolute; top: -12px; left: var(--x); width: var(--s); height: var(--s);
+  border-radius: 50%; background: #fff; opacity: .85;
+  animation: santa-fall var(--d) linear var(--w) infinite;
+}
+@keyframes santa-fall { to { transform: translate(28px, 105vh); } }
 @media (prefers-reduced-motion: reduce) {
-:is(#wrapwrap, body) .uk .santa-gift { animation: none; }
+:is(#wrapwrap, body) .uk .santa-box, :is(#wrapwrap, body) .uk .santa-burst, :is(#wrapwrap, body) .uk .santa-snow { animation: none; }
+:is(#wrapwrap, body) .uk .santa-snow { display: none; }
 }
 :is(#wrapwrap, body) .uk .face-box .hint { font-size: var(--step--1); color: var(--ink-soft); }
 /* ---- fitting into Odoo's Embed Code block ---- */
