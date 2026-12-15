@@ -628,6 +628,8 @@
   background: #fff; border-radius: 6px; padding: .14em .45em;
   font-variant-numeric: tabular-nums;
 }
+:is(#wrapwrap, body) .uk .offer-santa .offer-track { animation-duration: 42s; }
+:is(#wrapwrap, body) .uk .offer-gift { font-size: var(--step-2); line-height: 1; }
 @media (prefers-reduced-motion: reduce) {
 :is(#wrapwrap, body) .uk .offer-track { animation: none; }
 :is(#wrapwrap, body) .uk .offer::after { display: none; }
@@ -1013,6 +1015,33 @@
   padding: 8px 12px; margin-top: 10px; background: var(--surface);
   border-radius: var(--radius-sm); border: 1px solid var(--rule);
 }
+:is(#wrapwrap, body) .uk .bg-list { display: flex; flex-wrap: wrap; gap: 12px; }
+:is(#wrapwrap, body) .uk .bg-dot {
+  width: 58px; height: 58px; padding: 0; border-radius: 50%; overflow: hidden; cursor: pointer;
+  border: 2px solid var(--rule-strong); background: var(--sunk);
+  box-shadow: 0 0 0 0 var(--orange); transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+:is(#wrapwrap, body) .uk .bg-dot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+:is(#wrapwrap, body) .uk .bg-dot:hover { transform: scale(1.06); }
+:is(#wrapwrap, body) .uk .bg-dot[aria-pressed="true"] { border-color: var(--surface); box-shadow: 0 0 0 3px var(--orange); }
+:is(#wrapwrap, body) .uk .face-bgs[data-invalid] .bg-dot { border-color: var(--flag-red); }
+:is(#wrapwrap, body) .uk .face-box {
+  border: 1.5px dashed var(--orange); background: var(--orange-wash);
+  border-radius: var(--radius); padding: 16px 18px;
+}
+:is(#wrapwrap, body) .uk .face-box .field { margin-bottom: 0; }
+:is(#wrapwrap, body) .uk .face-drop {
+  display: flex; align-items: center; gap: 10px; margin-top: 8px; padding: 12px 14px;
+  background: var(--surface); border: 1.5px solid var(--rule-strong); border-radius: var(--radius-sm);
+  cursor: pointer; font-weight: 500; overflow-wrap: anywhere;
+}
+:is(#wrapwrap, body) .uk .face-drop svg { flex: none; color: var(--orange-deep); }
+:is(#wrapwrap, body) .uk .face-drop:hover { border-color: var(--orange); }
+:is(#wrapwrap, body) .uk .face-box:has(input:focus-visible) .face-drop { outline: 2px solid var(--orange); outline-offset: 2px; }
+:is(#wrapwrap, body) .uk .face-box[data-ready] .face-drop { border-color: var(--good); }
+:is(#wrapwrap, body) .uk .face-box[data-invalid] .face-drop { border-color: var(--flag-red); }
+:is(#wrapwrap, body) .uk .face-msg { margin: 8px 0 0; font-size: var(--step--1); font-weight: 600; color: var(--flag-red); }
+:is(#wrapwrap, body) .uk .face-rules { margin: 0; padding-left: 1.2em; display: grid; gap: 3px; font-size: var(--step--1); color: var(--ink-soft); }
 :is(#wrapwrap, body) .uk .addon-box {
   display: flex; gap: 12px; align-items: flex-start; cursor: pointer;
   border: 1.5px solid var(--rule-strong); border-radius: var(--radius);
@@ -1422,6 +1451,15 @@
 }
 :is(#wrapwrap, body) .uk .zoom-bar .zoom-btn { position: static; }
 :is(#wrapwrap, body) .uk .zoom-count { font-size: var(--step--1); min-width: 4.5ch; text-align: center; color: rgb(255 255 255 / .8); }
+:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card { text-align: center; border-top: 5px solid var(--orange); }
+:is(#wrapwrap, body) .uk .santa-pop .santa-gift { font-size: 3.4rem; line-height: 1; margin: 0 0 6px; display: inline-block; animation: santa-wiggle 2.4s ease-in-out infinite; }
+@keyframes santa-wiggle { 0%, 70%, 100% { rotate: 0deg; } 76% { rotate: -9deg; } 84% { rotate: 8deg; } 92% { rotate: -4deg; } }
+:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card h2 { margin-top: .2em; }
+:is(#wrapwrap, body) .uk .santa-pop .signup-pop-card p { font-size: var(--step-0); }
+@media (prefers-reduced-motion: reduce) {
+:is(#wrapwrap, body) .uk .santa-gift { animation: none; }
+}
+:is(#wrapwrap, body) .uk .face-box .hint { font-size: var(--step--1); color: var(--ink-soft); }
 /* ---- fitting into Odoo's Embed Code block ---- */
 .s_embed_code:has(.uk) { padding: 0 !important; text-align: start; }
 .s_embed_code_embedded:has(> .uk), .s_embed_code:has(.uk) > .container {
