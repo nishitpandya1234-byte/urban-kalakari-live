@@ -20,7 +20,7 @@
    save into Odoo CRM through the same endpoint Odoo's Form block posts to. */
 (function () {
   "use strict";
-  var CFG = {"chrome": "<div aria-label=\"Announcements\" class=\"announce\"> <div class=\"announce-track\"> <span>Free Shipping Above ₹500<\/span><span>Reviving Indian Classics<\/span><span>Meaningful Aesthetic Designs<\/span><span>Inspired by and Made in India<\/span><span aria-hidden=\"true\">Free Shipping Above ₹500<\/span><span aria-hidden=\"true\">Reviving Indian Classics<\/span><span aria-hidden=\"true\">Meaningful Aesthetic Designs<\/span><span aria-hidden=\"true\">Inspired by and Made in India<\/span> <\/div> <\/div><header class=\"header\"> <div class=\"wrap header-bar\"> <a aria-label=\"Urban Kalakari, home\" class=\"brand\" href=\"/\"> <img alt=\"Urban Kalakari\" class=\"brand-word\" height=\"40\" src=\"https://cdn.jsdelivr.net/gh/nishitpandya1234-byte/urban-kalakari-media@v2/static/logo/wordmark-on-white-400.png\" width=\"120\"/> <\/a> <nav aria-label=\"Primary\" class=\"nav\"> <a href=\"/\">Home<\/a> <a href=\"/shop\">Shop<\/a> <a href=\"/bulk-orders\">Bulk Orders<\/a> <a href=\"/about-us\">About us<\/a> <a href=\"/contact-us\">Contact us<\/a> <a href=\"/faq\">FAQ<\/a> <\/nav> <div class=\"header-actions\"> <button aria-label=\"Search products\" class=\"icon-btn\" data-open-search=\"\" type=\"button\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><circle cx=\"11\" cy=\"11\" r=\"7\"><\/circle><path d=\"m20 20-3.5-3.5\"><\/path><\/svg> <\/button> <a aria-label=\"Wishlist\" class=\"icon-btn\" href=\"/shop/wishlist\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z\"><\/path><\/svg> <span class=\"badge-count\" data-count=\"0\" data-wish-count=\"\"><\/span> <\/a> <a aria-label=\"Cart\" class=\"icon-btn\" href=\"/shop/cart\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z\"><\/path><path d=\"M3 6h18\"><\/path><path d=\"M16 10a4 4 0 0 1-8 0\"><\/path><\/svg> <span class=\"badge-count\" data-cart-count=\"\" data-count=\"0\"><\/span> <\/a> <a class=\"btn btn-ghost btn-signin\" data-signed-out=\"\" href=\"/web/login\">Login / Sign Up<\/a> <a class=\"profile-chip\" data-signed-in=\"\" hidden=\"\" href=\"/my\"> <span aria-hidden=\"true\" class=\"profile-initial\" data-profile-initial=\"\"><\/span> <span class=\"profile-name\" data-profile-name=\"\"><\/span> <\/a><a class=\"btn btn-ghost btn-signin\" data-signed-in=\"\" hidden=\"\" href=\"/my/orders\">My orders<\/a> <button aria-expanded=\"false\" aria-label=\"Open menu\" class=\"icon-btn nav-toggle\" data-open-drawer=\"\" type=\"button\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M3 6h18M3 12h18M3 18h18\"><\/path><\/svg> <\/button> <\/div> <\/div> <\/header><div class=\"drawer\" data-open=\"false\" id=\"drawer\"> <button aria-label=\"Close menu\" class=\"drawer-scrim\" data-close-drawer=\"\" tabindex=\"-1\" type=\"button\"><\/button> <div aria-label=\"Menu\" aria-modal=\"true\" class=\"drawer-panel\" role=\"dialog\"> <div class=\"drawer-head\"> <img alt=\"Urban Kalakari\" height=\"37\" src=\"https://cdn.jsdelivr.net/gh/nishitpandya1234-byte/urban-kalakari-media@v2/static/logo/wordmark-on-white-400.png\" width=\"110\"/> <button aria-label=\"Close menu\" class=\"icon-btn\" data-close-drawer=\"\" type=\"button\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M18 6 6 18M6 6l12 12\"><\/path><\/svg> <\/button> <\/div> <a href=\"/\">Home<\/a> <a href=\"/shop\">Shop<\/a> <a href=\"/bulk-orders\">Bulk Orders<\/a> <a href=\"/about-us\">About us<\/a> <a href=\"/contact-us\">Contact us<\/a> <a href=\"/faq\">FAQ<\/a> <a data-signed-out=\"\" href=\"/web/login\">Login / Sign Up<\/a> <a data-signed-in=\"\" hidden=\"\" href=\"/my\"><span data-profile-named=\"\" hidden=\"\"><span data-profile-fullname=\"\"><\/span><\/span><span data-profile-unnamed=\"\" hidden=\"\">My account<\/span><\/a><a data-signed-in=\"\" hidden=\"\" href=\"/my/orders\">My orders<\/a> <a class=\"btn btn-accent\" href=\"https://wa.me/919601018223\" rel=\"noopener\" style=\"margin-top:18px\" target=\"_blank\">WhatsApp us<\/a> <\/div> <\/div><dialog aria-label=\"Search products\" class=\"search-dialog\" id=\"search-dialog\"> <form class=\"search-form\" id=\"search-form\" method=\"dialog\" role=\"search\"> <button aria-label=\"Search\" class=\"icon-btn search-go\" type=\"submit\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><circle cx=\"11\" cy=\"11\" r=\"7\"><\/circle><path d=\"m20 20-3.5-3.5\"><\/path><\/svg> <\/button> <input aria-label=\"Search products\" autocomplete=\"off\" enterkeyhint=\"search\" id=\"search-input\" placeholder=\"Search bottles, jars, zodiac signs…\" type=\"search\"/> <button aria-label=\"Close search\" class=\"icon-btn\" data-close-search=\"\" type=\"button\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M18 6 6 18M6 6l12 12\"><\/path><\/svg> <\/button> <\/form> <div class=\"search-results\" data-filler=\"a all an and band bedroom best buy copper coppers drink for in india jewellery jewelry kalakari me minimal my new of online price prices shop show the urban water with\" data-jump='[{\"terms\": [\"bottel\", \"bottle\", \"bottles\", \"flask\", \"flasks\", \"hydration\", \"lota\", \"lotas\", \"sipper\", \"sippers\"], \"url\": \"/shop?ukp=shop/copper-bottles\"}, {\"terms\": [\"zodiac\"], \"under\": [\"bottel\", \"bottle\", \"bottles\", \"flask\", \"flasks\", \"hydration\", \"lota\", \"lotas\", \"sipper\", \"sippers\"], \"url\": \"/shop?ukp=shop/copper-bottles\"}, {\"terms\": [\"personality\"], \"under\": [\"bottel\", \"bottle\", \"bottles\", \"flask\", \"flasks\", \"hydration\", \"lota\", \"lotas\", \"sipper\", \"sippers\"], \"url\": \"/shop?ukp=shop/copper-bottles\"}, {\"terms\": [\"personalised\"], \"under\": [\"bottel\", \"bottle\", \"bottles\", \"flask\", \"flasks\", \"hydration\", \"lota\", \"lotas\", \"sipper\", \"sippers\"], \"url\": \"/shop?ukp=shop/copper-bottles\"}, {\"terms\": [\"bedside\", \"carafe\", \"carafes\", \"decanter\", \"decanters\", \"jar\", \"jars\", \"jug\", \"jugs\", \"kalash\", \"matka\", \"pitcher\", \"pitchers\", \"surahi\"], \"url\": \"/shop?ukp=shop/copper-jars\"}, {\"terms\": [\"half\", \"hammered\", \"tulip\"], \"under\": [\"bedside\", \"carafe\", \"carafes\", \"decanter\", \"decanters\", \"jar\", \"jars\", \"jug\", \"jugs\", \"kalash\", \"matka\", \"pitcher\", \"pitchers\", \"surahi\"], \"url\": \"/shop?ukp=shop/copper-jars\"}, {\"terms\": [\"printed\"], \"under\": [\"bedside\", \"carafe\", \"carafes\", \"decanter\", \"decanters\", \"jar\", \"jars\", \"jug\", \"jugs\", \"kalash\", \"matka\", \"pitcher\", \"pitchers\", \"surahi\"], \"url\": \"/shop?ukp=shop/copper-jars\"}, {\"terms\": [\"shaded\"], \"under\": [\"bedside\", \"carafe\", \"carafes\", \"decanter\", \"decanters\", \"jar\", \"jars\", \"jug\", \"jugs\", \"kalash\", \"matka\", \"pitcher\", \"pitchers\", \"surahi\"], \"url\": \"/shop?ukp=shop/copper-jars\"}, {\"terms\": [\"cup\", \"cups\", \"glass\", \"glasses\", \"mug\", \"mugs\", \"straw\", \"tumbler\", \"tumblers\", \"tumblr\"], \"url\": \"/shop?ukp=shop/copper-tumblers\"}, {\"terms\": [\"bangle\", \"bangles\", \"bracelet\", \"bracelets\", \"cuff\", \"cuffs\", \"kada\", \"kadas\", \"wrist\", \"wristband\", \"wristbands\"], \"url\": \"/shop?ukp=shop/copper-bracelets\"}, {\"terms\": [\"engraved\"], \"under\": [\"bangle\", \"bangles\", \"bracelet\", \"bracelets\", \"cuff\", \"cuffs\", \"kada\", \"kadas\", \"wrist\", \"wristband\", \"wristbands\"], \"url\": \"/shop?ukp=shop/copper-bracelets\"}, {\"terms\": [\"engrave\"], \"under\": [\"bangle\", \"bangles\", \"bracelet\", \"bracelets\", \"cuff\", \"cuffs\", \"kada\", \"kadas\", \"wrist\", \"wristband\", \"wristbands\"], \"url\": \"/shop?ukp=shop/copper-bracelets\"}, {\"terms\": [\"finger\", \"ring\", \"rings\"], \"url\": \"/shop?ukp=shop/copper-rings\"}, {\"terms\": [\"bundle\", \"bundles\", \"combo\", \"combos\", \"gift\", \"gifting\", \"gifts\", \"hamper\", \"hampers\", \"pair\", \"pairs\", \"present\", \"set\", \"sets\"], \"url\": \"/shop?ukp=shop/combo-sets\"}]' id=\"search-results\"><\/div> <\/dialog><a aria-label=\"Chat with us on WhatsApp\" class=\"fab-whatsapp\" href=\"https://wa.me/919601018223?text=Hi%20Urban%20Kalakari%21%20I%20have%20a%20question%20about%20your%20products\" rel=\"noopener\" target=\"_blank\"> <svg aria-hidden=\"true\" fill=\"currentColor\" viewbox=\"0 0 24 24\"><path d=\"M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15s-.77.96-.94 1.16c-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.19 1.87.12.57-.08 1.75-.71 2-1.4.25-.69.25-1.28.17-1.4-.07-.13-.27-.2-.57-.35zM12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.2 8.2 0 0 1 5.82 2.42 8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.24 8.23z\"><\/path><\/svg> <\/a><div aria-live=\"polite\" class=\"toast\" id=\"toast\" role=\"status\"><\/div>", "cdn": "https://cdn.jsdelivr.net/gh/nishitpandya1234-byte/urban-kalakari-media@v2/", "live": "https://cdn.jsdelivr.net/gh/nishitpandya1234-byte/urban-kalakari-live@main/", "fallback": {"aquarius": "/shop?ukp=aquarius", "aries": "/shop?ukp=aries", "blossom-hour-copper-bottle": "/shop?ukp=blossom-hour-copper-bottle", "cancer": "/shop?ukp=cancer", "capricorn": "/shop?ukp=capricorn", "certified-overthinker": "/shop?ukp=certified-overthinker", "day-dreamer": "/shop?ukp=day-dreamer", "blue-shaded-dual-tone-bottle": "/shop?ukp=blue-shaded-dual-tone-bottle", "pink-shaded-dual-tone-bottle": "/shop?ukp=pink-shaded-dual-tone-bottle", "face-illustration-copper-bottle": "/shop?ukp=face-illustration-copper-bottle", "gemini": "/shop?ukp=gemini", "god-s-favourite-child": "/shop?ukp=god-s-favourite-child", "golden-hour-copper-bottle": "/shop?ukp=golden-hour-copper-bottle", "red-half-hammered-bottle": "/shop?ukp=red-half-hammered-bottle", "green-half-hammered-bottle": "/shop?ukp=green-half-hammered-bottle", "leo": "/shop?ukp=leo", "libra": "/shop?ukp=libra", "midnight-hour-copper-bottle": "/shop?ukp=midnight-hour-copper-bottle", "official-thirst-trap": "/shop?ukp=official-thirst-trap", "pisces": "/shop?ukp=pisces", "sagittarius": "/shop?ukp=sagittarius", "scorpio": "/shop?ukp=scorpio", "lavender-sipper-bottle": "/shop?ukp=lavender-sipper-bottle", "orange-sipper-bottle": "/shop?ukp=orange-sipper-bottle", "yellow-sipper-bottle": "/shop?ukp=yellow-sipper-bottle", "taurus": "/shop?ukp=taurus", "virgo": "/shop?ukp=virgo", "half-hammered-tulip-jar-coffee-brown": "/shop?ukp=half-hammered-tulip-jar-coffee-brown", "half-hammered-tulip-jar-orange-rust": "/shop?ukp=half-hammered-tulip-jar-orange-rust", "half-hammered-tulip-jar-sage-green": "/shop?ukp=half-hammered-tulip-jar-sage-green", "minimal-printed-bedroom-jar-cards-print": "/shop?ukp=minimal-printed-bedroom-jar-cards-print", "minimal-printed-bedroom-jar-copper-wavy": "/shop?ukp=minimal-printed-bedroom-jar-copper-wavy", "minimal-printed-bedroom-jar-pastel-floral": "/shop?ukp=minimal-printed-bedroom-jar-pastel-floral", "shaded-bedroom-jar-coffee-brown": "/shop?ukp=shaded-bedroom-jar-coffee-brown", "shaded-bedroom-jar-pastel-ivory-sage-green": "/shop?ukp=shaded-bedroom-jar-pastel-ivory-sage-green", "shaded-bedroom-jar-pastel-yellow-blue": "/shop?ukp=shaded-bedroom-jar-pastel-yellow-blue", "charcoal-gray-tumbler-with-copper-straw": "/shop?ukp=charcoal-gray-tumbler-with-copper-straw", "ivory-lavender-multi-shaded-tumbler-with-copper-straw": "/shop?ukp=ivory-lavender-multi-shaded-tumbler-with-copper-straw", "pink-beige-striped-tumbler-with-copper-straw": "/shop?ukp=pink-beige-striped-tumbler-with-copper-straw", "braided-copper-bracelet": "/shop?ukp=braided-copper-bracelet", "chain-style-copper-bracelet": "/shop?ukp=chain-style-copper-bracelet", "designer-personalized-name-engraved-copper-bracelet": "/shop?ukp=designer-personalized-name-engraved-copper-bracelet", "leaf-style-copper-bracelet": "/shop?ukp=leaf-style-copper-bracelet", "plain-personalized-name-engraved-copper-bracelet": "/shop?ukp=plain-personalized-name-engraved-copper-bracelet", "watch-style-copper-bracelet": "/shop?ukp=watch-style-copper-bracelet", "wavy-copper-ring": "/shop?ukp=wavy-copper-ring", "zig-zag-copper-ring": "/shop?ukp=zig-zag-copper-ring", "printed-bottle-jar-two-glasses": "/shop?ukp=printed-bottle-jar-two-glasses", "evil-eye-bottle-two-glasses": "/shop?ukp=evil-eye-bottle-two-glasses", "half-hammered-bottle-two-glasses": "/shop?ukp=half-hammered-bottle-two-glasses", "multi-shaded-blue-bottle-two-glasses": "/shop?ukp=multi-shaded-blue-bottle-two-glasses", "printed-bedroom-jar-two-glasses": "/shop?ukp=printed-bedroom-jar-two-glasses", "shaded-bedroom-jar-two-glasses": "/shop?ukp=shaded-bedroom-jar-two-glasses", "ring-bracelet-set": "/shop?ukp=ring-bracelet-set"}, "names": {}, "remap": {"/copper-bottles": "/shop?uk=copper-bottles", "/copper-jars": "/shop?uk=copper-jars", "/copper-tumblers": "/shop?uk=copper-tumblers", "/copper-bracelets": "/shop?uk=copper-bracelets", "/copper-rings": "/shop?uk=copper-rings", "/combo-sets": "/shop?uk=combo-sets", "/all-products": "/shop?uk=all", "/contactus": "/contact-us"}, "links": {"shop": "/shop", "wishlist": "/shop/wishlist", "contact": "/contact-us"}, "phone": "919601018223", "freeMin": 500, "deliveryFee": 99, "santa": {"on": true, "_design_note": "Muskan, 16 Dec (second list): the popup copies the white box in her Secret Santa creative (Downloads/unnamed.png): gift box, 'Santa has left a gift for you!', 'No two gifts are same.', red 'Log In to Unwrap' button.", "eyebrow": "Secret Santa Offer", "ask": "Santa has left a gift for you!", "ask_sub": "No two gifts are same.", "ask_button": "Log In to Unwrap", "won_title": "Congratulations!", "won": "Santa has given you an exclusive gift which will be delivered to your email in few minutes. Meanwhile, add your favorites in your cart", "won_button": "Start shopping"}};
+  var CFG = {"chrome": "<div aria-label=\"Announcements\" class=\"announce\"> <div class=\"announce-track\"> <span>Free Shipping Above ₹500<\/span><span>Reviving Indian Classics<\/span><span>Meaningful Aesthetic Designs<\/span><span>Inspired by and Made in India<\/span><span aria-hidden=\"true\">Free Shipping Above ₹500<\/span><span aria-hidden=\"true\">Reviving Indian Classics<\/span><span aria-hidden=\"true\">Meaningful Aesthetic Designs<\/span><span aria-hidden=\"true\">Inspired by and Made in India<\/span> <\/div> <\/div><header class=\"header\"> <div class=\"wrap header-bar\"> <a aria-label=\"Urban Kalakari, home\" class=\"brand\" href=\"/\"> <img alt=\"Urban Kalakari\" class=\"brand-word\" height=\"40\" src=\"https://cdn.jsdelivr.net/gh/nishitpandya1234-byte/urban-kalakari-media@v2/static/logo/wordmark-on-white-400.png\" width=\"120\"/> <\/a> <nav aria-label=\"Primary\" class=\"nav\"> <a href=\"/\">Home<\/a> <a href=\"/shop\">Shop<\/a> <a href=\"/corporate-orders\">Corporate Orders<\/a> <a href=\"/wedding-orders\">Wedding Orders<\/a> <a href=\"/bulk-orders\">Bulk Orders<\/a> <a href=\"/about-us\">About us<\/a> <\/nav> <div class=\"header-actions\"> <button aria-label=\"Search products\" class=\"icon-btn\" data-open-search=\"\" type=\"button\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><circle cx=\"11\" cy=\"11\" r=\"7\"><\/circle><path d=\"m20 20-3.5-3.5\"><\/path><\/svg> <\/button> <a aria-label=\"Wishlist\" class=\"icon-btn\" href=\"/shop/wishlist\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z\"><\/path><\/svg> <span class=\"badge-count\" data-count=\"0\" data-wish-count=\"\"><\/span> <\/a> <a aria-label=\"Cart\" class=\"icon-btn\" href=\"/shop/cart\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z\"><\/path><path d=\"M3 6h18\"><\/path><path d=\"M16 10a4 4 0 0 1-8 0\"><\/path><\/svg> <span class=\"badge-count\" data-cart-count=\"\" data-count=\"0\"><\/span> <\/a> <a class=\"btn btn-ghost btn-signin\" data-signed-out=\"\" href=\"/web/login\">Login / Sign Up<\/a> <a class=\"profile-chip\" data-signed-in=\"\" hidden=\"\" href=\"/my\"> <span aria-hidden=\"true\" class=\"profile-initial\" data-profile-initial=\"\"><\/span> <span class=\"profile-name\" data-profile-name=\"\"><\/span> <\/a><a class=\"btn btn-ghost btn-signin\" data-signed-in=\"\" hidden=\"\" href=\"/my/orders\">My orders<\/a> <button aria-expanded=\"false\" aria-label=\"Open menu\" class=\"icon-btn nav-toggle\" data-open-drawer=\"\" type=\"button\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M3 6h18M3 12h18M3 18h18\"><\/path><\/svg> <\/button> <\/div> <\/div> <\/header><div class=\"drawer\" data-open=\"false\" id=\"drawer\"> <button aria-label=\"Close menu\" class=\"drawer-scrim\" data-close-drawer=\"\" tabindex=\"-1\" type=\"button\"><\/button> <div aria-label=\"Menu\" aria-modal=\"true\" class=\"drawer-panel\" role=\"dialog\"> <div class=\"drawer-head\"> <img alt=\"Urban Kalakari\" height=\"37\" src=\"https://cdn.jsdelivr.net/gh/nishitpandya1234-byte/urban-kalakari-media@v2/static/logo/wordmark-on-white-400.png\" width=\"110\"/> <button aria-label=\"Close menu\" class=\"icon-btn\" data-close-drawer=\"\" type=\"button\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M18 6 6 18M6 6l12 12\"><\/path><\/svg> <\/button> <\/div> <a data-nav-item=\"\" href=\"/\">Home<\/a> <a data-nav-item=\"\" href=\"/shop\">Shop<\/a> <a data-nav-item=\"\" href=\"/corporate-orders\">Corporate Orders<\/a> <a data-nav-item=\"\" href=\"/wedding-orders\">Wedding Orders<\/a> <a data-nav-item=\"\" href=\"/bulk-orders\">Bulk Orders<\/a> <a data-nav-item=\"\" href=\"/about-us\">About us<\/a> <a data-signed-out=\"\" href=\"/web/login\">Login / Sign Up<\/a> <a data-signed-in=\"\" hidden=\"\" href=\"/my\"><span data-profile-named=\"\" hidden=\"\"><span data-profile-fullname=\"\"><\/span><\/span><span data-profile-unnamed=\"\" hidden=\"\">My account<\/span><\/a><a data-signed-in=\"\" hidden=\"\" href=\"/my/orders\">My orders<\/a> <a class=\"btn btn-accent\" href=\"https://wa.me/919601018223\" rel=\"noopener\" style=\"margin-top:18px\" target=\"_blank\">WhatsApp us<\/a> <\/div> <\/div><dialog aria-label=\"Search products\" class=\"search-dialog\" id=\"search-dialog\"> <form class=\"search-form\" id=\"search-form\" method=\"dialog\" role=\"search\"> <button aria-label=\"Search\" class=\"icon-btn search-go\" type=\"submit\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><circle cx=\"11\" cy=\"11\" r=\"7\"><\/circle><path d=\"m20 20-3.5-3.5\"><\/path><\/svg> <\/button> <input aria-label=\"Search products\" autocomplete=\"off\" enterkeyhint=\"search\" id=\"search-input\" placeholder=\"Search bottles, jars, zodiac signs…\" type=\"search\"/> <button aria-label=\"Close search\" class=\"icon-btn\" data-close-search=\"\" type=\"button\"> <svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M18 6 6 18M6 6l12 12\"><\/path><\/svg> <\/button> <\/form> <div class=\"search-results\" data-filler=\"a all an and band bedroom best buy copper coppers drink for in india jewellery jewelry kalakari kalash me minimal my new of online price prices shop show the urban water with\" data-jump='[{\"terms\": [\"bottel\", \"bottle\", \"bottles\", \"flask\", \"flasks\", \"hydration\", \"lota\", \"lotas\", \"sipper\", \"sippers\"], \"url\": \"/shop?ukp=shop/copper-bottles\"}, {\"terms\": [\"zodiac\"], \"under\": [\"bottel\", \"bottle\", \"bottles\", \"flask\", \"flasks\", \"hydration\", \"lota\", \"lotas\", \"sipper\", \"sippers\"], \"url\": \"/shop?ukp=shop/copper-bottles\"}, {\"terms\": [\"personality\"], \"under\": [\"bottel\", \"bottle\", \"bottles\", \"flask\", \"flasks\", \"hydration\", \"lota\", \"lotas\", \"sipper\", \"sippers\"], \"url\": \"/shop?ukp=shop/copper-bottles\"}, {\"terms\": [\"personalised\"], \"under\": [\"bottel\", \"bottle\", \"bottles\", \"flask\", \"flasks\", \"hydration\", \"lota\", \"lotas\", \"sipper\", \"sippers\"], \"url\": \"/shop?ukp=shop/copper-bottles\"}, {\"terms\": [\"bedside\", \"carafe\", \"carafes\", \"decanter\", \"decanters\", \"jar\", \"jars\", \"jug\", \"jugs\", \"pitcher\", \"pitchers\"], \"url\": \"/shop?ukp=shop/copper-jars\"}, {\"terms\": [\"half\", \"hammered\", \"tulip\"], \"under\": [\"bedside\", \"carafe\", \"carafes\", \"decanter\", \"decanters\", \"jar\", \"jars\", \"jug\", \"jugs\", \"pitcher\", \"pitchers\"], \"url\": \"/shop?ukp=shop/copper-jars\"}, {\"terms\": [\"printed\"], \"under\": [\"bedside\", \"carafe\", \"carafes\", \"decanter\", \"decanters\", \"jar\", \"jars\", \"jug\", \"jugs\", \"pitcher\", \"pitchers\"], \"url\": \"/shop?ukp=shop/copper-jars\"}, {\"terms\": [\"shaded\"], \"under\": [\"bedside\", \"carafe\", \"carafes\", \"decanter\", \"decanters\", \"jar\", \"jars\", \"jug\", \"jugs\", \"pitcher\", \"pitchers\"], \"url\": \"/shop?ukp=shop/copper-jars\"}, {\"terms\": [\"dispenser\", \"dispensers\", \"matka\", \"matkas\", \"pot\", \"surahi\", \"tap\"], \"url\": \"/shop?ukp=shop/copper-dispensers\"}, {\"terms\": [\"cup\", \"cups\", \"glass\", \"glasses\", \"mug\", \"mugs\", \"straw\", \"tumbler\", \"tumblers\", \"tumblr\"], \"url\": \"/shop?ukp=shop/copper-tumblers\"}, {\"terms\": [\"bangle\", \"bangles\", \"bracelet\", \"bracelets\", \"cuff\", \"cuffs\", \"kada\", \"kadas\", \"wrist\", \"wristband\", \"wristbands\"], \"url\": \"/shop?ukp=shop/copper-bracelets\"}, {\"terms\": [\"engraved\"], \"under\": [\"bangle\", \"bangles\", \"bracelet\", \"bracelets\", \"cuff\", \"cuffs\", \"kada\", \"kadas\", \"wrist\", \"wristband\", \"wristbands\"], \"url\": \"/shop?ukp=shop/copper-bracelets\"}, {\"terms\": [\"engrave\"], \"under\": [\"bangle\", \"bangles\", \"bracelet\", \"bracelets\", \"cuff\", \"cuffs\", \"kada\", \"kadas\", \"wrist\", \"wristband\", \"wristbands\"], \"url\": \"/shop?ukp=shop/copper-bracelets\"}, {\"terms\": [\"finger\", \"ring\", \"rings\"], \"url\": \"/shop?ukp=shop/copper-rings\"}, {\"terms\": [\"bundle\", \"bundles\", \"combo\", \"combos\", \"gift\", \"gifting\", \"gifts\", \"hamper\", \"hampers\", \"pair\", \"pairs\", \"present\", \"set\", \"sets\"], \"url\": \"/shop?ukp=shop/combo-sets\"}]' id=\"search-results\"><\/div> <\/dialog><a aria-label=\"Chat with us on WhatsApp\" class=\"fab-whatsapp\" href=\"https://wa.me/919601018223?text=Hi%20Urban%20Kalakari%21%20I%20have%20a%20question%20about%20your%20products\" rel=\"noopener\" target=\"_blank\"> <svg aria-hidden=\"true\" fill=\"currentColor\" viewbox=\"0 0 24 24\"><path d=\"M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15s-.77.96-.94 1.16c-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.19 1.87.12.57-.08 1.75-.71 2-1.4.25-.69.25-1.28.17-1.4-.07-.13-.27-.2-.57-.35zM12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.2 8.2 0 0 1 5.82 2.42 8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.24 8.23z\"><\/path><\/svg> <\/a><div aria-live=\"polite\" class=\"toast\" id=\"toast\" role=\"status\"><\/div>", "cdn": "https://cdn.jsdelivr.net/gh/nishitpandya1234-byte/urban-kalakari-media@v2/", "live": "https://cdn.jsdelivr.net/gh/nishitpandya1234-byte/urban-kalakari-live@main/", "fallback": {"aquarius": "/shop?ukp=aquarius", "aries": "/shop?ukp=aries", "blossom-hour-copper-bottle": "/shop?ukp=blossom-hour-copper-bottle", "cancer": "/shop?ukp=cancer", "capricorn": "/shop?ukp=capricorn", "certified-overthinker": "/shop?ukp=certified-overthinker", "day-dreamer": "/shop?ukp=day-dreamer", "blue-shaded-dual-tone-bottle": "/shop?ukp=blue-shaded-dual-tone-bottle", "pink-shaded-dual-tone-bottle": "/shop?ukp=pink-shaded-dual-tone-bottle", "face-illustration-copper-bottle": "/shop?ukp=face-illustration-copper-bottle", "gemini": "/shop?ukp=gemini", "god-s-favourite-child": "/shop?ukp=god-s-favourite-child", "golden-hour-copper-bottle": "/shop?ukp=golden-hour-copper-bottle", "red-half-hammered-bottle": "/shop?ukp=red-half-hammered-bottle", "green-half-hammered-bottle": "/shop?ukp=green-half-hammered-bottle", "leo": "/shop?ukp=leo", "libra": "/shop?ukp=libra", "midnight-hour-copper-bottle": "/shop?ukp=midnight-hour-copper-bottle", "official-thirst-trap": "/shop?ukp=official-thirst-trap", "pisces": "/shop?ukp=pisces", "sagittarius": "/shop?ukp=sagittarius", "scorpio": "/shop?ukp=scorpio", "orange-sipper-bottle": "/shop?ukp=orange-sipper-bottle", "beige-sipper-bottle": "/shop?ukp=beige-sipper-bottle", "taurus": "/shop?ukp=taurus", "virgo": "/shop?ukp=virgo", "half-hammered-tulip-jar-coffee-brown": "/shop?ukp=half-hammered-tulip-jar-coffee-brown", "half-hammered-tulip-jar-orange-rust": "/shop?ukp=half-hammered-tulip-jar-orange-rust", "half-hammered-tulip-jar-sage-green": "/shop?ukp=half-hammered-tulip-jar-sage-green", "minimal-printed-bedroom-jar-cards-print": "/shop?ukp=minimal-printed-bedroom-jar-cards-print", "minimal-printed-bedroom-jar-copper-wavy": "/shop?ukp=minimal-printed-bedroom-jar-copper-wavy", "minimal-printed-bedroom-jar-pastel-floral": "/shop?ukp=minimal-printed-bedroom-jar-pastel-floral", "shaded-bedroom-jar-coffee-brown": "/shop?ukp=shaded-bedroom-jar-coffee-brown", "shaded-bedroom-jar-pastel-ivory-sage-green": "/shop?ukp=shaded-bedroom-jar-pastel-ivory-sage-green", "shaded-bedroom-jar-pastel-yellow-blue": "/shop?ukp=shaded-bedroom-jar-pastel-yellow-blue", "charcoal-gray-tumbler-with-copper-straw": "/shop?ukp=charcoal-gray-tumbler-with-copper-straw", "ivory-lavender-multi-shaded-tumbler-with-copper-straw": "/shop?ukp=ivory-lavender-multi-shaded-tumbler-with-copper-straw", "pink-beige-striped-tumbler-with-copper-straw": "/shop?ukp=pink-beige-striped-tumbler-with-copper-straw", "braided-copper-bracelet": "/shop?ukp=braided-copper-bracelet", "chain-style-copper-bracelet": "/shop?ukp=chain-style-copper-bracelet", "designer-personalized-name-engraved-copper-bracelet": "/shop?ukp=designer-personalized-name-engraved-copper-bracelet", "leaf-style-copper-bracelet": "/shop?ukp=leaf-style-copper-bracelet", "plain-personalized-name-engraved-copper-bracelet": "/shop?ukp=plain-personalized-name-engraved-copper-bracelet", "watch-style-copper-bracelet": "/shop?ukp=watch-style-copper-bracelet", "wavy-copper-ring": "/shop?ukp=wavy-copper-ring", "zig-zag-copper-ring": "/shop?ukp=zig-zag-copper-ring", "printed-bottle-jar-two-glasses": "/shop?ukp=printed-bottle-jar-two-glasses", "evil-eye-bottle-two-glasses": "/shop?ukp=evil-eye-bottle-two-glasses", "half-hammered-bottle-two-glasses": "/shop?ukp=half-hammered-bottle-two-glasses", "multi-shaded-blue-bottle-two-glasses": "/shop?ukp=multi-shaded-blue-bottle-two-glasses", "printed-bedroom-jar-two-glasses": "/shop?ukp=printed-bedroom-jar-two-glasses", "shaded-bedroom-jar-two-glasses": "/shop?ukp=shaded-bedroom-jar-two-glasses", "ring-bracelet-set": "/shop?ukp=ring-bracelet-set", "hammered-copper-dispenser": "/shop?ukp=hammered-copper-dispenser", "ginkgo-print-copper-dispenser": "/shop?ukp=ginkgo-print-copper-dispenser", "floral-check-copper-dispenser": "/shop?ukp=floral-check-copper-dispenser"}, "names": {}, "remap": {"/copper-bottles": "/shop?uk=copper-bottles", "/copper-jars": "/shop?uk=copper-jars", "/copper-dispensers": "/shop?uk=copper-dispensers", "/copper-tumblers": "/shop?uk=copper-tumblers", "/copper-bracelets": "/shop?uk=copper-bracelets", "/copper-rings": "/shop?uk=copper-rings", "/combo-sets": "/shop?uk=combo-sets", "/all-products": "/shop?uk=all", "/contactus": "/contact-us"}, "links": {"shop": "/shop", "wishlist": "/shop/wishlist", "contact": "/contact-us"}, "phone": "919601018223", "freeMin": 500, "deliveryFee": 99, "santa": {"on": true, "_design_note": "Muskan, 16 Dec (second list): the popup copies the white box in her Secret Santa creative (Downloads/unnamed.png): gift box, 'Santa has left a gift for you!', 'No two gifts are same.', red 'Log In to Unwrap' button.", "eyebrow": "Secret Santa Offer", "ask": "Santa has left a gift for you!", "ask_sub": "No two gifts are same.", "ask_button": "Log In to Unwrap", "won_title": "Congratulations!", "won": "Santa has given you an exclusive gift which will be delivered to your email in few minutes. Meanwhile, add your favorites in your cart", "won_button": "Start shopping"}, "fresh": {"/": "h/index.html", "/about-us": "h/about.html", "/bulk-orders": "h/bulk-orders.html", "/faq": "h/faq.html", "/contact-us": "h/contact.html", "/privacy": "h/privacy-policy.html", "/terms-conditions": "h/terms-and-conditions.html", "/shipping-policy": "h/shipping-policy.html", "/returns-refunds": "h/returns-and-refunds.html", "/corporate-orders": "h/corporate-orders.html", "/wedding-orders": "h/wedding-orders.html"}, "footer": "f/footer.html", "contentUrl": "/website-content", "oldMenu": "/ /shop /bulk-orders /about-us /faq"};
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var ROOT = "";          // the lifted search code prefixes this to every URL
@@ -31,6 +31,16 @@
   // the loader's cache-buster, so a fix shows within ten minutes, not a week
   var V = (window.UK && window.UK.v) || "";
   function live(path) { return CFG.live + path + (V ? "?v=" + V : ""); }
+
+  // A page drawn fresh (home, bulk, corporate ...) hides the old pasted copy
+  // until ours is in, so the old one never flashes; never longer than 8 s.
+  (function () {
+    var here = location.pathname.replace(/\/+$/, "") || "/";
+    if (!CFG.fresh || !CFG.fresh[here]) return;
+    var h = document.documentElement;
+    h.classList.add("uk-fresh-wait");
+    setTimeout(function () { h.classList.remove("uk-fresh-wait"); }, 8000);
+  })();
 
   function initCarousel() {
     var root = $("[data-carousel]");
@@ -1279,7 +1289,9 @@
                               $(".oe_currency_value", priceBox));
       var base = priceBox && $("del .oe_currency_value", priceBox);
       var ribbon = $(".o_ribbons, .o_wsale_ribbon", card);
+      var pic = $("img", card);
       return {
+        img: pic ? (pic.getAttribute("src") || "").split("?")[0] : "",
         name: (card.getAttribute("aria-label") || (a ? a.textContent : "")).replace(/\s+/g, " ").trim(),
         url: href.split("?")[0],
         tmpl: tmpl, pid: pid || 0,
@@ -1297,6 +1309,12 @@
         .then(function (html) {
           var doc = new DOMParser().parseFromString(html, "text/html");
           readGrid(doc).forEach(function (p) { if (!seen[p.url]) { seen[p.url] = 1; all.push(p); } });
+          if (!all.cats) {
+            var cs = {};
+            all.cats = $$('a[href*="/shop/category/"]', doc).map(function (a) {
+              return { name: a.textContent.replace(/\s+/g, " ").trim(), url: a.getAttribute("href").split("?")[0] };
+            }).filter(function (c) { if (!c.name || cs[c.url]) return false; cs[c.url] = 1; return true; });
+          }
           var next = $('.products_pager a.page-link[rel="next"], .products_pager li.page-item:not(.disabled) a[rel="next"]', doc);
           if (!next) {
             // pagers without rel="next": the link after the active page
@@ -1315,11 +1333,12 @@
   function odooProducts() {
     try {
       var c = JSON.parse(sget(CACHE) || "null");
-      if (c && Date.now() - c.t < CACHE_MS && c.list && c.list.length) return Promise.resolve(c.list);
+      if (c && Date.now() - c.t < CACHE_MS && c.list && c.list.length) { odooCats = c.cats || []; return Promise.resolve(c.list); }
     } catch (e) { /* stale or broken cache: read again */ }
     return fetchGrid().then(function (list) {
       if (!list.length) return list;     // don't keep "nothing" for ten minutes
-      sset(CACHE, JSON.stringify({ t: Date.now(), list: list }));
+      sset(CACHE, JSON.stringify({ t: Date.now(), list: list, cats: list.cats || [] }));
+      odooCats = list.cats || [];
       return list;
     });
   }
@@ -1407,6 +1426,16 @@
       var wish = $("[data-wish]", card);
       if (!o) {
         if (!oLoaded) return;        // Odoo not read: leave the card as it is
+        // 17 Dec: unpublished in Odoo (or deleted) = gone from the site.
+        // Only a product we list as new and not on sale yet stays, as
+        // "Coming soon".
+        var entry = null;
+        for (var ci = 0; ci < catalog.length; ci++) if (catalog[ci].id === id) entry = catalog[ci];
+        if (entry && !entry.soon) {
+          var cell = card.parentNode && card.parentNode.tagName === "LI" ? card.parentNode : card;
+          cell.hidden = true;
+          return;
+        }
         // not on sale in Odoo yet: the card still opens our page for it
         card.classList.add("uk-not-in-odoo");
         $$("a.card-media, .card-name a", card).forEach(function (a) { a.setAttribute("href", soonUrl(id) + tail); });
@@ -1415,6 +1444,25 @@
         return;
       }
       $$("a.card-media, .card-name a", card).forEach(function (a) { a.setAttribute("href", o.url + tail); });
+      // her photo and her name from Odoo, except on cards drawn with a photo
+      // shot for that spot (bestsellers, the face bottle's five looks)
+      if (o.img && !card.hasAttribute("data-keep-img") && !look) {
+        var pic = $("a.card-media img", card);
+        if (pic && pic.getAttribute("data-odoo") !== o.img) {
+          pic.setAttribute("data-odoo", o.img);
+          pic.src = odooImg(o, 512); pic.removeAttribute("srcset"); pic.removeAttribute("sizes");
+        }
+      }
+      var nm = $(".card-name a", card);
+      if (nm && o.name) {
+        // compare with our full name (the link's title); a short shelf name
+        // ("Leo" under the Zodiac heading) stays while Odoo agrees with it
+        var mine = nm.getAttribute("data-name") || nm.textContent.trim();
+        nm.setAttribute("data-name", mine);
+        var full = nm.getAttribute("title") || mine;
+        var show = shownName(full, o.name) === full ? mine : o.name;
+        if (nm.textContent.trim() !== show) nm.textContent = show;
+      }
       var price = $("[data-card-price]", card);
       if (price && o.price) price.textContent = rupees(o.price);
       var box = $(".card-price", card);
@@ -1535,12 +1583,14 @@
 
   function lead(kind, f) {
     var g = function (k) { return (f.get(k) || "").toString().trim(); };
-    if (kind === "bulk") {
+    if (kind === "bulk" || kind === "corporate" || kind === "wedding") {
+      var label = { bulk: "Bulk", corporate: "Corporate", wedding: "Wedding" }[kind];
+      var page = { bulk: "Bulk Orders", corporate: "Corporate Orders", wedding: "Wedding Orders" }[kind];
       return {
-        name: "Bulk order inquiry: " + (g("company") || g("name")) + (g("purpose") ? " (" + g("purpose") + ")" : ""),
+        name: label + " order inquiry: " + (g("company") || g("name")) + (g("purpose") ? " (" + g("purpose") + ")" : ""),
         contact_name: g("name"), phone: g("phone"), email_from: g("email"), partner_name: g("company"),
         description: g("requirement") + "\n\nCompany: " + g("company") + "\nCity: " + g("city") +
-                     "\nPurpose: " + g("purpose") + "\n(From the Bulk Orders page)"
+                     "\nPurpose: " + g("purpose") + "\n(From the " + page + " page)"
       };
     }
     return {
@@ -1552,8 +1602,8 @@
 
   function whatsappText(kind, f) {
     var g = function (k) { return (f.get(k) || "").toString().trim(); };
-    return kind === "bulk"
-      ? "Hi Urban Kalakari, a bulk order inquiry.\nName: " + g("name") + "\nCompany: " + g("company") +
+    return kind !== "contact"
+      ? "Hi Urban Kalakari, a " + kind + " order inquiry.\nName: " + g("name") + "\nCompany: " + g("company") +
         "\nCity: " + g("city") + "\nPurpose: " + g("purpose") + "\n" + g("requirement")
       : "Hi Urban Kalakari, I'm " + g("name") + ".\n" + g("message");
   }
@@ -1566,7 +1616,7 @@
     card.innerHTML = failed
       ? '<h2>That did not go through.</h2><p>Nothing was lost: send the same message on WhatsApp and we will pick it up from there.</p>' +
         '<p><a class="btn btn-accent" target="_blank" rel="noopener" href="' + wa + '">Send it on WhatsApp</a></p>'
-      : '<h2>Thank you! Our team will contact you soon.</h2><p>We have your ' + (kind === "bulk" ? "inquiry" : "message") +
+      : '<h2>Thank you! Our team will contact you soon.</h2><p>We have your ' + (kind !== "contact" ? "inquiry" : "message") +
         '. Someone from Urban Kalakari will get back to you, usually on WhatsApp, sometimes by email.</p>' +
         '<p><a class="btn btn-accent" href="' + CFG.links.shop + '">Keep browsing</a> ' +
         '<a class="btn btn-ghost" target="_blank" rel="noopener" href="https://wa.me/' + CFG.phone + '">Message us now</a></p>';
@@ -1721,6 +1771,12 @@
     var wish = $(".buy-row [data-wish]", box);
     if (wish) wish.setAttribute("aria-pressed", wishIds().indexOf(o.pid) > -1 ? "true" : "false");
     box.setAttribute("data-uk-odoo", o.tmpl);
+    // 17 Dec: her photos, her name, her description, her options
+    useOdooGallery(box, odooGallery(odoo));
+    var h1 = $("h1", box);
+    if (h1 && o.name) { var show = shownName(h1.textContent.trim(), o.name); if (show !== h1.textContent.trim()) { h1.textContent = show; title(show); } }
+    useOdooDescription(box);
+    initOdooOptions(box, odoo, engraveAttr(odoo));
   }
 
   /* Engraving on Odoo is a never-a-variant attribute: a free "No engraving"
@@ -1885,7 +1941,13 @@
     (face ? sendPhoto(face) : Promise.resolve(null)).then(function (ref) {
     photoRef = ref;
     if (face) name = face.bgName + (ref ? ", photo ref #" + ref : ", photo to follow on WhatsApp");
-    var params = { product_template_id: o.tmpl, product_id: o.pid, quantity: n };
+    var pidEl = odoo && $('input.product_id, input[name="product_id"]', odoo);
+    var pid = (pidEl && parseInt(pidEl.value, 10)) || o.pid;
+    var params = { product_template_id: o.tmpl, product_id: pid, quantity: n };
+    if (odoo && !eng) {
+      var nv = chosenValues(odoo, null, false, true);
+      if (nv.length) params.no_variant_attribute_value_ids = nv;
+    }
     if (eng) {
       // the name goes on the order line as Odoo's own free-text value
       params.no_variant_attribute_value_ids = chosenValues(odoo, eng, !!name, true);
@@ -2112,17 +2174,624 @@
     }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ["class"] });
   }
 
+  /* ======================================================================
+     Muskan, 15 Dec: "she shouldn't have to come to us for website changes".
+     Everything below reads what the site shows from Odoo itself:
+     * the menu         -> Odoo's own menu editor (odooMenu)
+     * words and photos -> one Odoo page, /website-content, that she edits
+                           like a document (loadContent / applyContent)
+     * products         -> Odoo's product name, photos, description, options,
+                           published or not (wireCards, pdpFromOdoo, extras)
+     and every page is drawn fresh from the live repo, so nothing is pasted
+     into Odoo ever again (freshPage).
+     ====================================================================== */
+
+  function nkey(s) {
+    return String(s || "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+  }
+
+  /* ---------- the Website content page ----------
+     Plain Odoo blocks. Each section starts with a heading; under it, a list
+     (one line per item), a table (first row is the heading row, then one row
+     per item) or "Name: value" lines. A line starting with 👉 is help text for
+     her and is skipped. Anything missing keeps what the site shows by default. */
+  var CONTENT_CACHE = "uk:content";
+
+  function cellOf(td) {
+    var img = $("img", td);
+    var a = $("a[href]", td);
+    var frame = $("iframe[src]", td);
+    var t = td.textContent.replace(/\s+/g, " ").trim();
+    var src = img ? (img.getAttribute("src") || img.getAttribute("data-src") || "") : "";
+    if (src && !/^(https?:|\/\/|\/)/.test(src)) src = "/" + src;
+    var href = a ? a.getAttribute("href") : "";
+    var vid = frame ? frame.getAttribute("src") : "";
+    if (!vid && /(youtu\.?be|\.mp4|\.webm|\.mov)/i.test(href || t)) vid = href || t;
+    return { t: t, img: src, href: href || "", v: vid || "" };
+  }
+
+  function parseContent(html) {
+    var doc = new DOMParser().parseFromString(html, "text/html");
+    var root = $("#wrap", doc) || doc.body;
+    var out = {}, cur = null;
+    $$("h1, h2, h3, h4, table, ul, ol, p, img, iframe", root).forEach(function (el) {
+      var tag = el.tagName;
+      if (/^H[1-4]$/.test(tag)) {
+        if (el.closest("table")) return;
+        var k = nkey(el.textContent);
+        if (!k) return;
+        cur = out[k] = { lines: [], rows: [], fields: {} };
+        return;
+      }
+      if (!cur) return;
+      if (tag === "TABLE") {
+        if (el.parentNode.closest("table")) return;
+        $$("tr", el).slice(1).forEach(function (tr) {
+          var cells = $$("td, th", tr).map(cellOf);
+          if (!cells.some(function (c) { return c.t || c.img || c.v; })) return;
+          cur.rows.push(cells);
+          if (cells.length >= 2 && cells[0].t && !cells[0].img) cur.fields[nkey(cells[0].t)] = cells[1].t;
+        });
+        return;
+      }
+      if (el.closest("table")) return;
+      if (tag === "UL" || tag === "OL") {
+        $$("li", el).forEach(function (li) {
+          var t = li.textContent.replace(/\s+/g, " ").trim();
+          if (t && t.indexOf("👉") !== 0) cur.lines.push(t);
+        });
+        return;
+      }
+      if (el.closest("li")) return;
+      if (tag === "P") {
+        var t = el.textContent.replace(/\s+/g, " ").trim();
+        if (!t || t.indexOf("👉") === 0) return;
+        var m = /^([^:]{1,40}):\s*(.+)$/.exec(t);
+        if (m) cur.fields[nkey(m[1])] = m[2].trim();
+        return;
+      }
+      if (tag === "IMG" || tag === "IFRAME") {
+        if (el.closest("p") && /^👉/.test(el.closest("p").textContent.trim())) return;
+        var box = document.createElement("td");
+        box.appendChild(el.cloneNode(true));
+        cur.rows.push([cellOf(box)]);
+      }
+    });
+    return out;
+  }
+
+  function loadContent() {
+    if (!CFG.contentUrl) return Promise.resolve({});
+    try {
+      var c = JSON.parse(sget(CONTENT_CACHE) || "null");
+      if (c && Date.now() - c.t < CACHE_MS) return Promise.resolve(c.data);
+    } catch (e) { /* read again */ }
+    return fetch(CFG.contentUrl, { credentials: "same-origin" })
+      .then(function (r) { return r.ok ? r.text() : ""; })
+      .then(function (h) {
+        var data = h ? parseContent(h) : {};
+        sset(CONTENT_CACHE, JSON.stringify({ t: Date.now(), data: data }));
+        return data;
+      })
+      .catch(function () { return {}; });
+  }
+
+  function sect(C, name) { return C[nkey(name)] || null; }
+
+  function youtubeId(u) {
+    var m = /(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/.exec(u || "");
+    return m ? m[1] : "";
+  }
+
+  function setVideo(el, url) {
+    var id = youtubeId(url);
+    if (id) {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&mute=1&loop=1&playlist=" + id + "&playsinline=1&controls=1&rel=0";
+      f.allow = "autoplay; encrypted-media; picture-in-picture";
+      f.setAttribute("allowfullscreen", "");
+      f.loading = "lazy";
+      f.title = "Video";
+      f.className = el.className;
+      f.style.cssText = "width:100%;height:100%;border:0;display:block";
+      el.replaceWith(f);
+      var fig = f.closest("figure");
+      var snd = fig && $(".video-sound", fig);
+      if (snd) snd.hidden = true;
+      return;
+    }
+    el.removeAttribute("poster");
+    el.setAttribute("src", url);
+  }
+
+  function imgTarget(el) {
+    if (el.tagName === "IMG" || el.tagName === "SOURCE") return el;
+    var inner = $("img", el);
+    if (inner) return inner;
+    var n = el.nextElementSibling;
+    return n && n.tagName === "IMG" ? n : null;
+  }
+
+  function fillRow(row, cells) {
+    $$("[data-cms-img]", row).forEach(function (el) {
+      var c = cells[parseInt(el.getAttribute("data-cms-img"), 10) - 1];
+      var t = imgTarget(el);
+      if (!t) return;
+      if (t.tagName === "SOURCE") {
+        if (c && c.img) t.setAttribute("srcset", c.img); else t.remove();
+        return;
+      }
+      if (c && c.img) {
+        t.setAttribute("src", c.img);
+        t.removeAttribute("srcset"); t.removeAttribute("sizes");
+        t.removeAttribute("width"); t.removeAttribute("height");
+        t.hidden = false;
+        if (c.t && !t.getAttribute("alt")) t.setAttribute("alt", c.t);
+      } else {
+        t.hidden = true;
+        t.removeAttribute("srcset");
+        t.setAttribute("src", "");
+      }
+    });
+    // the backdrop of a "contain" slide is a blurred copy of its own picture
+    var back = $(".hero-backdrop", row);
+    if (back && cells[0] && cells[0].img) back.setAttribute("src", cells[0].img);
+    $$("[data-cms-txt]", row).forEach(function (el) {
+      var c = cells[parseInt(el.getAttribute("data-cms-txt"), 10) - 1];
+      el.textContent = c ? c.t : "";
+    });
+    $$("[data-cms-link]", row).forEach(function (el) {
+      var c = cells[parseInt(el.getAttribute("data-cms-link"), 10) - 1];
+      var to = c && (c.href || (/^(\/|https?:)/.test(c.t) ? c.t : ""));
+      el.setAttribute("href", to || CFG.links.shop);
+    });
+    $$("[data-cms-vid]", row).forEach(function (el) {
+      var c = cells[parseInt(el.getAttribute("data-cms-vid"), 10) - 1];
+      if (c && c.v) setVideo(el, c.v);
+      else if (c && c.href) setVideo(el, c.href);
+    });
+  }
+
+  function applyContent(scope, C) {
+    if (!C || !Object.keys(C).length) return;
+    $$("[data-cms-text]", scope).forEach(function (el) {
+      var parts = el.getAttribute("data-cms-text").split(".");
+      var s = sect(C, parts[0]);
+      var v = s && s.fields[nkey(parts[1])];
+      if (v) el.textContent = v;
+    });
+    $$("[data-cms-lines]", scope).forEach(function (el) {
+      var s = sect(C, el.getAttribute("data-cms-lines"));
+      if (!s || !s.lines.length) return;
+      var groups = $$("[data-cms-group]", el);
+      if (!groups.length) groups = [el];
+      groups.forEach(function (g) {
+        var items = $$("[data-cms-item]", g);
+        if (!items.length) return;
+        var tpl = items[0];
+        items.forEach(function (i) { i.remove(); });
+        s.lines.forEach(function (line) {
+          var c = tpl.cloneNode(true);
+          ($("[data-cms-t]", c) || c).textContent = line;
+          g.appendChild(c);
+        });
+      });
+      var joined = $("[data-cms-joined]", el);
+      if (joined) joined.textContent = s.lines.join(" ");
+    });
+    $$("[data-cms-rows]", scope).forEach(function (el) {
+      var key = el.getAttribute("data-cms-rows");
+      var s = sect(C, key);
+      if (!s || !s.rows.length) return;
+      var rows = $$("[data-cms-row]", el).filter(function (r) { return r.parentNode.closest("[data-cms-rows]") === el; });
+      if (!rows.length) return;
+      // a picture table whose pictures all went missing (a paste that lost
+      // them) keeps today's pictures rather than showing empty boxes
+      var wantsImg = $("[data-cms-img]", rows[0]) || rows[0].hasAttribute("data-cms-img");
+      var hasImg = s.rows.some(function (cells) { return cells.some(function (c) { return c.img; }); });
+      var wantsVid = $("[data-cms-vid]", rows[0]);
+      var hasVid = s.rows.some(function (cells) { return cells.some(function (c) { return c.v || c.href; }); });
+      if ((wantsImg && !hasImg && !wantsVid) || (wantsVid && !hasVid)) return;
+      var tpl = rows[0];
+      var anchor = rows[rows.length - 1].nextSibling;
+      rows.forEach(function (r) { r.remove(); });
+      s.rows.forEach(function (cells) {
+        var c = tpl.cloneNode(true);
+        c.hidden = false;
+        fillRow(c, cells);
+        el.insertBefore(c, anchor);
+      });
+      // things that come one per row, like the hero's dots
+      $$('[data-cms-repeat="' + key + '"]', scope).forEach(function (box) {
+        var want = s.rows.length + (parseInt(box.getAttribute("data-cms-extra"), 10) || 0);
+        var kids = Array.prototype.slice.call(box.children);
+        if (!kids.length) return;
+        while (box.children.length > want && box.children.length > 1) box.lastElementChild.remove();
+        while (box.children.length < want) {
+          var k = kids[kids.length - 1].cloneNode(true);
+          k.setAttribute("aria-selected", "false");
+          box.appendChild(k);
+        }
+      });
+    });
+  }
+
+  // Secret Santa words and on/off, from the "Santa popup" table
+  function santaFrom(C) {
+    var s = sect(C, "santa popup");
+    if (!s) return;
+    var f = s.fields;
+    var on = f["show popup"];
+    if (on && /^(no|off|false|0)$/i.test(on)) { CFG.santa = null; return; }
+    if (!CFG.santa && on && /^(yes|on|true|1)$/i.test(on)) CFG.santa = {};
+    if (!CFG.santa) return;
+    var map = { ask: "title", ask_sub: "line under title", ask_button: "button",
+                won_title: "after login title", won: "after login text", won_button: "after login button" };
+    Object.keys(map).forEach(function (k) { if (f[map[k]]) CFG.santa[k] = f[map[k]]; });
+  }
+
+  /* ---------- the menu, from Odoo's own menu editor ----------
+     Until she first edits Odoo's menu (it still reads Home, Shop, Bulk
+     Orders, About Us, FAQ, the menu from October) ours stands; from then on
+     Odoo's is the menu, in Odoo's order, with Odoo's names. */
+  function odooMenu() {
+    var links = $$("#top #top_menu > li.nav-item > a.nav-link, #top #top_menu > li > a.dropdown-toggle").map(function (a) {
+      return { href: a.getAttribute("href") || "#", label: a.textContent.replace(/\s+/g, " ").trim() };
+    }).filter(function (l) { return l.label && !/^\/web\/(login|signup)/.test(l.href) && l.href !== "#"; });
+    if (!links.length) return;
+    var sig = links.map(function (l) { return l.href.replace(/\/+$/, "") || "/"; }).join(" ");
+    if (sig === CFG.oldMenu) return;
+    var nav = $(".uk-chrome nav.nav");
+    if (nav) nav.innerHTML = links.map(function (l) { return '<a href="' + esc(l.href) + '">' + esc(l.label) + "</a>"; }).join("");
+    var panel = $(".uk-chrome .drawer-panel");
+    if (panel) {
+      var old = $$("a[data-nav-item]", panel);
+      var at = old.length ? old[0] : null;
+      links.forEach(function (l) {
+        var a = document.createElement("a");
+        a.setAttribute("href", l.href);
+        a.setAttribute("data-nav-item", "");
+        a.textContent = l.label;
+        if (at) panel.insertBefore(a, at); else panel.appendChild(a);
+      });
+      old.forEach(function (a) { a.remove(); });
+    }
+    markCurrent();
+  }
+
+  /* ---------- every page drawn fresh from the live repo ----------
+     The Embed Code blocks pasted into Odoo in October still hold old copies.
+     Odoo keeps those in a <template> and paints them itself; we hide them and
+     put the current page in their place. Pages that do not exist in Odoo yet
+     (Corporate and Wedding Orders, until she makes them) are Odoo's "page not
+     found", and get drawn the same way. Her own Odoo blocks on any of these
+     pages stay, below ours. */
+  function pathKey() { return location.pathname.replace(/\/+$/, "") || "/"; }
+
+  function markPasted() {
+    $$("#wrap .s_embed_code, footer .s_embed_code").forEach(function (sec) {
+      var tpl = $("template.s_embed_code_saved", sec);
+      var code = tpl ? tpl.innerHTML : sec.innerHTML;
+      if (/class="uk(\s|")/.test(code)) sec.classList.add("uk-pasted");
+    });
+  }
+
+  function notFound() {
+    return /^(page not found|404)/i.test(document.title) || !!$(".o_not_found, #wrap .o_page_404");
+  }
+
+  function freshPage() {
+    var frag = CFG.fresh[pathKey()];
+    if (!frag) return null;
+    return fragment(frag).then(function (h) {
+      markPasted();
+      var box = mount(h);
+      document.documentElement.classList.add("uk-fresh");
+      if (notFound()) document.documentElement.classList.add("uk-own");
+      var h1 = $("h1", box);
+      if (h1 && notFound()) title(h1.textContent.trim());
+      return box;
+    });
+  }
+
+  function freshFooter() {
+    var foot = $("footer#bottom, #bottom, footer");
+    if (!foot || !CFG.footer) return Promise.resolve();
+    return fragment(CFG.footer).then(function (h) {
+      markPasted();
+      var box = document.createElement("div");
+      box.className = "uk uk-footer-fresh";
+      box.innerHTML = h;
+      var host = $("#footer", foot) || foot;
+      host.insertBefore(box, host.firstChild);
+      fixLinks(box);
+      $$("[data-year]", box).forEach(function (el) { el.textContent = new Date().getFullYear(); });
+      document.documentElement.classList.add("uk-fresh-footer");
+    }).catch(function () { /* the pasted footer stays */ });
+  }
+
+  /* ---------- products straight from Odoo ---------- */
+
+  // the name she gives a product in Odoo wins, unless ours only adds words
+  // around it ("Aries" in Odoo, "Aries Copper Bottle" here, asked for in
+  // round 9)
+  function shownName(ours, odoo) {
+    if (!odoo) return ours;
+    var a = core(odoo), b = core(ours);
+    if (!a || a === b || within(a, b)) return ours;
+    return odoo;
+  }
+
+  function odooImg(o, size) {
+    if (!o || !o.img) return "";
+    return o.img.replace(/\/image_\d+(\/|$)/, "/image_" + (size || 1024) + "$1");
+  }
+
+  // Odoo products she added that are not in our catalogue: they join search,
+  // the All products page and the category page whose name matches theirs
+  var extras = [];
+
+  function findExtras() {
+    var used = {};
+    Object.keys(oById).forEach(function (k) { used[oById[k].url] = 1; });
+    extras = oList.filter(function (o) { return !used[o.url] && !/\bstraw\b/i.test(o.name); });
+    extras.forEach(function (o) {
+      var id = "odoo-" + o.tmpl;
+      oById[id] = o;
+      catalog.push({ id: id, name: o.name, price: o.price, mrp: o.mrp, img: odooImg(o, 512), url: o.url,
+                     category: "", edition: "", t: norm(o.name), k: "", variants: [] });
+    });
+  }
+
+  function extraCard(tpl, o) {
+    var card = tpl.cloneNode(true);
+    var id = "odoo-" + o.tmpl;
+    card.setAttribute("data-product", id);
+    card.removeAttribute("data-look");
+    card.removeAttribute("data-keep-img");
+    card.classList.remove("uk-not-in-odoo");
+    card.hidden = false;
+    $$("[data-add], [data-wish]", card).forEach(function (b) {
+      b.setAttribute(b.hasAttribute("data-add") ? "data-add" : "data-wish", id);
+      b.removeAttribute("data-needs-options"); b.disabled = false;
+    });
+    var add = $("[data-add]", card);
+    if (add) add.textContent = "Add to cart";
+    $$(".card-name a, .card-name", card).forEach(function (n) { if (!$("a", n)) n.textContent = o.name; });
+    var ed = $(".card-edition, .card-cat", card);
+    if (ed) ed.textContent = "";
+    var pic = $("a.card-media img", card) || $("img", card);
+    if (pic) { pic.src = odooImg(o, 512); pic.removeAttribute("srcset"); pic.alt = o.name; }
+    $$("a.card-media img + img, .card-hover", card).forEach(function (x) { x.remove(); });
+    return card;
+  }
+
+  function placeExtras(grid, list) {
+    var tpl = $("article.card[data-product]", grid);
+    if (!tpl || !list.length) return;
+    list.forEach(function (o) {
+      var c = extraCard(tpl, o);
+      var holder = tpl.parentNode.tagName === "LI" ? tpl.parentNode.cloneNode(false) : null;
+      if (holder) { holder.appendChild(c); grid.appendChild(holder); } else grid.appendChild(c);
+    });
+  }
+
+  var odooCats = null;   // [{name, url}] off the shop sidebar
+  function categoryGrid(url) {
+    var all = [], seen = {};
+    function page(u, left) {
+      return fetch(u, { credentials: "same-origin" }).then(function (r) { return r.text(); }).then(function (html) {
+        var doc = new DOMParser().parseFromString(html, "text/html");
+        readGrid(doc).forEach(function (p) { if (!seen[p.url]) { seen[p.url] = 1; all.push(p); } });
+        var next = $('.products_pager a[rel="next"]', doc);
+        var to = next && next.getAttribute("href");
+        return to && left > 0 && to !== u ? page(to, left - 1) : all;
+      });
+    }
+    return page(url, 6);
+  }
+
+  function showExtras() {
+    var drawn = $(".uk-drawn");
+    if (!drawn || !extras.length) return;
+    var own = ownPage();
+    if (!own || own.kind !== "c") return;
+    var grid = $(".grid-products", drawn);
+    if (!grid) return;
+    if (own.id === "all") { placeExtras(grid, extras); wireCards(); return; }
+    var h1 = $("h1", drawn);
+    var want = nkey(h1 ? h1.textContent : own.id.replace(/-/g, " "));
+    var cat = (odooCats || []).filter(function (c) { return nkey(c.name) === want; })[0];
+    if (!cat) return;
+    categoryGrid(cat.url).then(function (list) {
+      var mine = {};
+      extras.forEach(function (e) { mine[e.url] = e; });
+      placeExtras(grid, list.filter(function (o) { return mine[o.url]; }).map(function (o) { return mine[o.url]; }));
+      wireCards();
+    }).catch(function () {});
+  }
+
+  /* On our product page: Odoo's photos, Odoo's description, Odoo's options. */
+  function odooGallery(odoo) {
+    var seen = {}, out = [];
+    $$("#product_detail img", document).forEach(function (im) {
+      var src = im.getAttribute("src") || "";
+      var m = /\/web\/image\/(product\.(?:product|template|image))\/(\d+)\//.exec(src);
+      if (!m || /image_(64|128|256)\//.test(src)) return;
+      var key = m[1] + m[2];
+      if (seen[key]) return;
+      seen[key] = 1;
+      out.push({ src: src.replace(/\/image_\d+\//, "/image_1024/"), full: src.replace(/\/image_\d+\//, "/image_1920/"),
+                 name: (im.getAttribute("alt") || "").trim() });
+    });
+    return out;
+  }
+
+  function useOdooGallery(box, pics) {
+    var spin = pics.filter(function (p) { return /^360/i.test(p.name); });
+    var still = pics.filter(function (p) { return !/^360/i.test(p.name); });
+    var gal = $("[data-gallery]", box);
+    if (!gal) return;
+    var main = $(".gallery-main img", gal);
+    var zoom = $(".gallery-main [data-zoom-open]", gal);
+    var thumbs = $(".gallery-thumbs", gal);
+    // she added photos of her own (more than the one imported): hers replace
+    // ours; with only the one, it replaces our first and ours follow
+    if (still.length && main) {
+      main.src = still[0].src; main.removeAttribute("srcset"); main.removeAttribute("sizes");
+      if (zoom) zoom.setAttribute("data-zoom", still[0].full);
+      if (still.length > 1 || !thumbs) {
+        if (!thumbs) {
+          thumbs = document.createElement("div");
+          thumbs.className = "gallery-thumbs";
+          thumbs.setAttribute("role", "group");
+          thumbs.setAttribute("aria-label", "Product images");
+          gal.appendChild(thumbs);
+        }
+        thumbs.innerHTML = still.map(function (p, i) {
+          return '<button class="gallery-thumb" type="button" data-full="' + esc(p.src) + '" data-zoom="' + esc(p.full) +
+            '" aria-current="' + (i ? "false" : "true") + '" aria-label="View image ' + (i + 1) + '"><img src="' +
+            esc(p.src.replace("/image_1024/", "/image_256/")) + '" alt="" width="68" height="85" loading="lazy"></button>';
+        }).join("");
+        if (still.length < 2) thumbs.hidden = true;
+      } else {
+        var first = $(".gallery-thumb", thumbs);
+        if (first) {
+          first.setAttribute("data-full", still[0].src); first.setAttribute("data-zoom", still[0].full);
+          var ti = $("img", first); if (ti) ti.src = still[0].src.replace("/image_1024/", "/image_256/");
+        }
+      }
+    }
+    if (spin.length > 1) initSpin(gal, spin);
+  }
+
+  /* Muskan item 9: a 360 degree view. Photos in Odoo named "360 ..." (one
+     per angle, in order) turn as the shopper drags across, or moves the mouse
+     over, the picture. Any number of photos; 24 or more turns smoothly. */
+  function initSpin(gal, frames) {
+    var holder = $(".gallery-main", gal);
+    if (!holder) return;
+    var main = $("img", holder);
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "gallery-thumb gallery-thumb-360";
+    btn.setAttribute("aria-label", "Turn the product around, 360 degrees");
+    btn.innerHTML = '<span style="font:700 13px var(--display)">360°</span>';
+    var thumbs = $(".gallery-thumbs", gal);
+    if (thumbs) { thumbs.hidden = false; thumbs.insertBefore(btn, thumbs.firstChild); }
+    frames.forEach(function (f) { var i = new Image(); i.src = f.src; });
+    var on = false, i = 0, startX = 0, startI = 0;
+    var hint = document.createElement("span");
+    hint.className = "spin-hint";
+    hint.textContent = "Drag to turn it around";
+    function show(n) { i = (n % frames.length + frames.length) % frames.length; main.src = frames[i].src; main.removeAttribute("srcset"); }
+    function start() {
+      on = true; holder.classList.add("spin"); holder.appendChild(hint); show(0);
+      if (thumbs) $$(".gallery-thumb", thumbs).forEach(function (t) { t.setAttribute("aria-current", t === btn ? "true" : "false"); });
+    }
+    btn.addEventListener("click", start);
+    if (thumbs) thumbs.addEventListener("click", function (e) { if (!e.target.closest(".gallery-thumb-360")) { on = false; holder.classList.remove("spin"); hint.remove(); } });
+    holder.addEventListener("pointerdown", function (e) { if (!on) return; startX = e.clientX; startI = i; holder.setPointerCapture(e.pointerId); });
+    holder.addEventListener("pointermove", function (e) {
+      if (!on) return;
+      var w = holder.clientWidth || 1;
+      if (e.buttons) show(startI + Math.round((e.clientX - startX) / w * frames.length));
+      else if (e.pointerType === "mouse") show(Math.round(e.offsetX / w * frames.length));
+    });
+    holder.addEventListener("click", function (e) { if (on) { e.preventDefault(); e.stopPropagation(); } }, true);
+    start();
+  }
+
+  // her own description (Odoo's "full description" blocks under the product)
+  function useOdooDescription(box) {
+    var d = $("#product_full_description");
+    if (!d || d.textContent.replace(/\s+/g, "").length < 30) return;
+    d.classList.add("uk-odoo-desc");
+    // right under the product, not after the shelves at the foot of the page
+    var ours = $("[data-our-copy]", box);
+    var top = ours && ours.closest(".wrap");
+    if (top && top.parentNode) top.parentNode.insertBefore(d, top.nextSibling);
+    $$("[data-our-copy], [data-our-details]", box).forEach(function (el) { el.hidden = true; });
+  }
+
+  /* Item 14 (and any choice she adds in Odoo): every Odoo attribute on the
+     product that is not the engraving becomes a row of round buttons. A click
+     ticks Odoo's own hidden choice, so Odoo works out the price and the
+     variant, and our price follows Odoo's. An attribute whose name mentions
+     glasses gets the wording she asked for. */
+  function initOdooOptions(box, odoo, eng) {
+    var slot = $("[data-odoo-options]", box);
+    if (!slot || !odoo) return;
+    var groups = {};
+    $$(".js_add_cart_variants input.js_variant_change, .js_add_cart_variants select.js_variant_change", odoo).forEach(function (el) {
+      if (eng && el.name === eng.custom.name) return;
+      (groups[el.name] = groups[el.name] || []).push(el);
+    });
+    var names = Object.keys(groups);
+    if (!names.length) return;
+    names.forEach(function (name) {
+      var els = groups[name];
+      var li = els[0].closest("li, .variant_attribute, [data-attribute_name]");
+      var label = (li && (li.getAttribute("data-attribute_name") || li.getAttribute("data-attribute-name"))) ||
+                  els[0].getAttribute("data-attribute-name") ||
+                  (li && $(".attribute_name, strong, h6, legend", li) && $(".attribute_name, strong, h6, legend", li).textContent) || "Choose";
+      label = label.replace(/\s+/g, " ").trim();
+      if (/glass/i.test(label)) label = "Please select the number of glasses";
+      var opts = [];
+      if (els[0].tagName === "SELECT") {
+        $$("option", els[0]).forEach(function (op) { opts.push({ el: els[0], value: op.value, name: op.textContent.trim(), extra: "", on: op.selected }); });
+      } else {
+        els.forEach(function (r) {
+          var lab = r.closest("label") || (r.id && $('label[for="' + r.id + '"]', odoo)) || r.parentNode;
+          var badge = lab && $(".badge", lab);
+          var nm = r.getAttribute("data-value-name") || (lab ? lab.textContent.replace(badge ? badge.textContent : "", "") : r.value);
+          opts.push({ el: r, value: r.value, name: nm.replace(/\s+/g, " ").trim(), extra: badge ? badge.textContent.replace(/\s+/g, " ").trim() : "", on: r.checked });
+        });
+      }
+      var row = document.createElement("div");
+      row.className = "option-group";
+      row.innerHTML = '<p class="option-label">' + esc(label) + '</p><div class="opt-circles" role="group" aria-label="' + esc(label) + '"></div>';
+      var wrap = $(".opt-circles", row);
+      opts.forEach(function (op) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "opt-circle";
+        b.setAttribute("aria-pressed", op.on ? "true" : "false");
+        b.innerHTML = esc(op.name) + (op.extra ? "<small>" + esc(op.extra) + "</small>" : "");
+        b.addEventListener("click", function () {
+          $$(".opt-circle", wrap).forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          if (op.el.tagName === "SELECT") { op.el.value = op.value; op.el.dispatchEvent(new Event("change", { bubbles: true })); }
+          else { op.el.checked = true; op.el.click(); op.el.dispatchEvent(new Event("change", { bubbles: true })); }
+        });
+        wrap.appendChild(b);
+      });
+      slot.appendChild(row);
+    });
+    slot.hidden = false;
+    // our price follows Odoo's as the choice changes it
+    var amount = $("[data-price]", box);
+    var src = $(".product_price", odoo);
+    if (amount && src && window.MutationObserver) {
+      new MutationObserver(function () {
+        var p = odooNum($(".oe_price .oe_currency_value", src));
+        if (p) { amount.setAttribute("data-base", p); amount.textContent = rupees(p); var addon = $("[data-addon]", box); if (addon) addon.dispatchEvent(new Event("change", { bubbles: true })); }
+      }).observe(src, { childList: true, subtree: true, characterData: true });
+    }
+  }
+
   /* ---------- boot ---------- */
 
   function boot() {
     if (window.__ukBooted) return;
     window.__ukBooted = true;
     var html = document.documentElement;
-    if (!editing()) { injectChrome(); odooHead(); if (!initSanta()) initPopup(); }
+    if (pathKey() === CFG.contentUrl) html.classList.add("uk-content-page");
+    var content = editing() ? Promise.resolve({}) : loadContent();
+    if (!editing()) { injectChrome(); odooHead(); odooMenu(); }
     markShop();
     fixLinks();
     $$(".uk [data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
-    initOdooForms(); initCardClicks(); initCartTotals();
+    initCardClicks(); initCartTotals();
     // search reads `catalog` each time it renders, so it can open before the
     // catalogue lands; until then it offers nothing rather than failing
     if ($("#search-dialog")) initSearch();
@@ -2174,16 +2843,26 @@
         });
       });
     } else {
-      drawn = editing() ? Promise.resolve() : freshHome();
+      drawn = editing() ? Promise.resolve() : (freshPage() || Promise.resolve());
     }
+    var foot = editing() ? Promise.resolve() : freshFooter();
 
-    drawn.catch(function () { /* fall back to Odoo's own page */ }).then(function () {
+    Promise.all([drawn.catch(function () { /* fall back to Odoo's own page */ }), content, foot]).then(function (r) {
+      var C = r[1] || {};
+      // her words and pictures over ours, then everything starts moving
+      applyContent(document, C);
+      santaFrom(C);
+      if (!editing() && !initSanta()) initPopup();
       unwait();
+      html.classList.remove("uk-fresh-wait");
+      initOdooForms();
       initCarousel(); initOffer(); initSwipe(); initInviewPlay(); initRails(); initVideos();
       initShop();
       return matched;
     }).then(function () {
+      if (oLoaded) findExtras();
       wireCards();
+      showExtras();
     });
   }
 
