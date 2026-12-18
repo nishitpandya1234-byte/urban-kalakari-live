@@ -1657,6 +1657,19 @@
 :is(#wrapwrap, body) .uk .callout .callout-arrow { transform: none; }
 :is(#wrapwrap, body) .uk .metals { align-items: start; }
 :is(#wrapwrap, body) .uk .metal-media:has(> img[hidden]) { display: none; }
+:is(#wrapwrap, body) .uk .proof-inner { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: clamp(14px, 2vw, 22px); }
+:is(#wrapwrap, body) .uk .proof-eyebrow { margin: 0; font-family: var(--mono, monospace); text-transform: uppercase; letter-spacing: .14em; font-size: var(--step--1, .85rem); color: rgb(255 255 255 / .8); }
+:is(#wrapwrap, body) .uk .proof-number { justify-items: center; }
+:is(#wrapwrap, body) .uk .proof-line { max-width: none; }
+:is(#wrapwrap, body) .uk .proof-stats { list-style: none; margin: 4px 0 6px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 18px; }
+:is(#wrapwrap, body) .uk .proof-stat { display: inline-flex; align-items: baseline; gap: .35em; padding: 10px 20px; border-radius: 999px; background: rgb(255 255 255 / .1); border: 1px solid rgb(255 255 255 / .22); font-size: var(--step-1, 1.15rem); }
+:is(#wrapwrap, body) .uk .proof-stat strong { font-family: var(--display); font-size: 1.5em; color: var(--orange, #FF7B28); line-height: 1; }
+:is(#wrapwrap, body) .uk .proof-badges { width: min(100%, 440px); margin-top: 8px; }
+:is(#wrapwrap, body) .uk .pdp-sticker { margin: 22px 0 6px; }
+:is(#wrapwrap, body) .uk .pdp-sticker img { display: block; width: min(100%, 340px); height: auto; filter: drop-shadow(0 6px 16px rgb(20 33 46 / .16)); }
+:is(#wrapwrap, body) .uk .tag-oos { background: #2B2B2B; color: #fff; }
+:is(#wrapwrap, body) .uk .card.uk-oos .card-media img { filter: grayscale(.55) opacity(.85); }
+:is(#wrapwrap, body) .uk .pdp-oos { display: inline-block; margin: 0 0 8px; }
 /* ---- fitting into Odoo's Embed Code block ---- */
 .s_embed_code:has(.uk) { padding: 0 !important; text-align: start; }
 .s_embed_code_embedded:has(> .uk), .s_embed_code:has(.uk) > .container {
